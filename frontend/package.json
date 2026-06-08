@@ -18,5 +18,7 @@
     "tailwindcss": "^4.1.0",
     "yup": "^1.6.1"
   },
-  "devDependencies": {}
+  "devDependencies": {
+    "@netlify/plugin-nextjs": "^5.15.11"
+  }
 }

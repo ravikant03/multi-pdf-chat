@@ -9,7 +9,7 @@ const ai = new GoogleGenAI({
 });
 
 export async function extractTextFromScannedPDF(pdfPath) {
-  const tempDir = await fs.mkdtemp(path.join(os.tmpdir(), "pdf-chat-ocr-"));
+  const tempDir = await fs.mkdtemp(path.join(os.tmpdir(), "pdf-chat-ocr"));
 
   try {
     console.log(`Processing scanned PDF: ${pdfPath}`);
